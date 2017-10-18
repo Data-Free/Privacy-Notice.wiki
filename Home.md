@@ -31,3 +31,7 @@ This includes:
 * User phone number
 * User location
 * User search history
+
+### Twilio
+Data Free utilizes Twilio's SMS API. 
+See their privacy notice here: https://www.twilio.com/legal/privacy
