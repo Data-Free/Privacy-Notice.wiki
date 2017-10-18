@@ -15,7 +15,6 @@ Data Free does not save information about its users.
 This includes:
 * User phone numbers
 * User search history
-* User search history
 * User locations
 * User behavior patterns
 
